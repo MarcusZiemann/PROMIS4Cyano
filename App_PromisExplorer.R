@@ -482,7 +482,8 @@ server <- function(input, output, session){
             #legend.background = element_rect(linetype = 2, size = 0.5, colour = 1),
             legend.position = "bottom",
             axis.title.y = element_blank(),
-            axis.text.y = element_text(size = 12, face = "plain")) + #+ eval(call)
+            axis.text.y = element_text(size = 12, face = "plain"),
+            plot.margin = margin(t = 0, r = 0, b = 0, l = 60)) + #+ eval(call)
       geom_text(aes(label = lab), color = "black", size = 10) 
   })
   
