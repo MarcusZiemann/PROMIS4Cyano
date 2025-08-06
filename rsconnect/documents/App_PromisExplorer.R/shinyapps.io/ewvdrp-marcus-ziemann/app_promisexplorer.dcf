@@ -5,6 +5,6 @@ account: ewvdrp-marcus-ziemann
 server: shinyapps.io
 hostUrl: https://api.shinyapps.io/v1
 appId: 10898061
-bundleId: 10734458
+bundleId: 10735597
 url: https://ewvdrp-marcus-ziemann.shinyapps.io/app_promisexplorer/
 version: 1
